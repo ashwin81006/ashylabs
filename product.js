@@ -25,7 +25,7 @@ const params = new URLSearchParams(window.location.search);
 const productId = params.get('id');
 const product = PRODUCTS.find((p) => p.id === productId) || PRODUCTS[0];
 
-document.title = `${product.name} — TechByAshy`;
+document.title = `${product.name} — AshyLabs`;
 
 const isWeb = product.type === 'web';
 const iconSvg = PRODUCT_ICONS[product.id] || '';

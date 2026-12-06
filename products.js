@@ -1,5 +1,6 @@
-// Shared product catalog for TechByAshy.
-// Place your compiled PC builds and Android APKs in the `downloads/` folder for direct Vercel hosting.
+const BLOB_BASE_URL = 'https://hoz8vfre6fhpaigq.public.blob.vercel-storage.com';
+
+// Shared product catalog for AshyLabs.
 const PRODUCTS = [
   {
     id: 'ctrlx',
@@ -22,12 +23,12 @@ const PRODUCTS = [
     downloads: {
       pc: {
         label: 'Download PC Receiver',
-        file: 'downloads/ctrlx-pc.zip',
+        file: `${BLOB_BASE_URL}/ctrlx-pc.zip`,
         meta: 'Windows · Java / Win32',
       },
       apk: {
         label: 'Download APK',
-        file: 'downloads/ctrlx.apk',
+        file: `${BLOB_BASE_URL}/ctrlx.apk`,
         meta: 'Android · .apk',
       },
     },
@@ -54,7 +55,7 @@ const PRODUCTS = [
     downloads: {
       pc: {
         label: 'Download PC',
-        file: 'downloads/forge-win64.zip',
+        file: `${BLOB_BASE_URL}/forge-win64.zip`,
         meta: 'Windows x64 · Qt 6',
       },
     },
@@ -81,12 +82,12 @@ const PRODUCTS = [
     downloads: {
       pc: {
         label: 'Download PC',
-        file: 'downloads/duel-arena-pc.zip',
+        file: `${BLOB_BASE_URL}/duel-arena-pc.zip`,
         meta: 'Windows · Unity Build',
       },
       apk: {
         label: 'Download APK',
-        file: 'downloads/duel-arena.apk',
+        file: `${BLOB_BASE_URL}/duel-arena.apk`,
         meta: 'Android · .apk',
       },
     },
@@ -113,12 +114,12 @@ const PRODUCTS = [
     downloads: {
       pc: {
         label: 'Download PC',
-        file: 'downloads/mafiacorp-pc.zip',
+        file: `${BLOB_BASE_URL}/mafiacorp-pc.zip`,
         meta: 'Windows · .NET MAUI',
       },
       apk: {
         label: 'Download APK',
-        file: 'downloads/mafiacorp.apk',
+        file: `${BLOB_BASE_URL}/mafiacorp.apk`,
         meta: 'Android · .apk',
       },
     },
@@ -145,12 +146,12 @@ const PRODUCTS = [
     downloads: {
       pc: {
         label: 'Download PC',
-        file: 'downloads/zync-pc.zip',
+        file: `${BLOB_BASE_URL}/zync-pc.zip`,
         meta: 'Windows x64 · .NET 10',
       },
       apk: {
         label: 'Download APK',
-        file: 'downloads/zync.apk',
+        file: `${BLOB_BASE_URL}/zync.apk`,
         meta: 'Android · .apk',
       },
     },

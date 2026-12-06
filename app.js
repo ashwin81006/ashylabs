@@ -467,7 +467,7 @@ if (reportForm) {
           Accept: 'application/json',
         },
         body: JSON.stringify({
-          _subject: `[TechByAshy ${data.typeLabel}] ${data.productName}: ${data.subject}`,
+          _subject: `[AshyLabs ${data.typeLabel}] ${data.productName}: ${data.subject}`,
           _template: 'table',
           Type: data.typeLabel,
           Product: data.productName,

@@ -21,7 +21,7 @@ export default async function handler(req, res) {
         Accept: 'application/json',
       },
       body: JSON.stringify({
-        _subject: body._subject || '[TechByAshy] New Report',
+        _subject: body._subject || '[AshyLabs] New Report',
         _template: 'table',
         Type: body.Type || 'Bug Report',
         Product: body.Product || 'General',
