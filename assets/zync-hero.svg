@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="zGlow1" cx="28%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#09090e" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="zGlow2" cx="75%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#09090e" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="zBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.1" />
+    </linearGradient>
+    <pattern id="zGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="#09090e" />
+  <rect width="800" height="500" fill="url(#zGrid)" />
+  <rect width="800" height="500" fill="url(#zGlow1)" />
+  <rect width="800" height="500" fill="url(#zGlow2)" />
+
+  <!-- Peer-to-peer transfer beam -->
+  <path d="M 275 250 C 350 205, 450 295, 525 250" fill="none" stroke="url(#zBeam)" stroke-width="3" stroke-dasharray="8 6" />
+  <circle cx="345" cy="233" r="4.5" fill="#38bdf8" />
+  <circle cx="400" cy="250" r="6" fill="#34d399" />
+  <circle cx="455" cy="267" r="4.5" fill="#38bdf8" />
+
+  <!-- Left Device: Desktop / Receiver with QR -->
+  <g transform="translate(115, 145)">
+    <rect x="0" y="0" width="165" height="190" rx="16" fill="#12121a" stroke="rgba(56,189,248,0.45)" stroke-width="2" />
+    <rect x="14" y="16" width="137" height="122" rx="10" fill="#0b0b11" stroke="rgba(255,255,255,0.08)" />
+    <!-- Stylized QR Code -->
+    <g transform="translate(46, 36)" fill="#e4e4e7">
+      <rect x="0" y="0" width="22" height="22" rx="3" fill="none" stroke="#38bdf8" stroke-width="3" />
+      <rect x="6" y="6" width="10" height="10" rx="1.5" fill="#38bdf8" />
+      <rect x="50" y="0" width="22" height="22" rx="3" fill="none" stroke="#38bdf8" stroke-width="3" />
+      <rect x="56" y="6" width="10" height="10" rx="1.5" fill="#38bdf8" />
+      <rect x="0" y="50" width="22" height="22" rx="3" fill="none" stroke="#34d399" stroke-width="3" />
+      <rect x="6" y="56" width="10" height="10" rx="1.5" fill="#34d399" />
+      <rect x="30" y="6" width="8" height="8" rx="1" opacity="0.85" />
+      <rect x="30" y="22" width="14" height="8" rx="1" opacity="0.7" />
+      <rect x="28" y="36" width="18" height="8" rx="1" fill="#34d399" />
+      <rect x="52" y="34" width="18" height="10" rx="1" opacity="0.85" />
+      <rect x="34" y="52" width="12" height="18" rx="1" opacity="0.8" />
+      <rect x="54" y="54" width="16" height="16" rx="2" fill="#38bdf8" opacity="0.9" />
+    </g>
+    <rect x="26" y="152" width="113" height="8" rx="4" fill="rgba(255,255,255,0.12)" />
+    <rect x="44" y="166" width="77" height="6" rx="3" fill="rgba(56,189,248,0.45)" />
+  </g>
+
+  <!-- Right Device: Mobile / Sender -->
+  <g transform="translate(525, 130)">
+    <rect x="0" y="0" width="145" height="235" rx="22" fill="#12121a" stroke="rgba(52,211,153,0.45)" stroke-width="2" />
+    <rect x="52" y="12" width="41" height="5" rx="2.5" fill="rgba(255,255,255,0.15)" />
+    <rect x="14" y="28" width="117" height="166" rx="12" fill="#0b0b11" stroke="rgba(255,255,255,0.08)" />
+    <!-- File transfer cards -->
+    <rect x="24" y="44" width="97" height="32" rx="7" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.3)" />
+    <rect x="34" y="55" width="48" height="5" rx="2.5" fill="#7dd3fc" />
+    <rect x="34" y="64" width="30" height="4" rx="2" fill="rgba(255,255,255,0.25)" />
+
+    <rect x="24" y="86" width="97" height="32" rx="7" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.3)" />
+    <rect x="34" y="97" width="56" height="5" rx="2.5" fill="#6ee7b7" />
+    <rect x="34" y="106" width="36" height="4" rx="2" fill="rgba(255,255,255,0.25)" />
+
+    <!-- Progress bar -->
+    <rect x="24" y="138" width="97" height="8" rx="4" fill="rgba(255,255,255,0.08)" />
+    <rect x="24" y="138" width="74" height="8" rx="4" fill="#34d399" />
+    <rect x="44" y="160" width="57" height="18" rx="9" fill="rgba(52,211,153,0.2)" stroke="rgba(52,211,153,0.45)" />
+  </g>
+</svg>

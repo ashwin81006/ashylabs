@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" fill="none">
+  <defs>
+    <!-- Deep Space / Obsidian Canvas -->
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070a14" />
+      <stop offset="50%" stop-color="#0d1326" />
+      <stop offset="100%" stop-color="#060911" />
+    </linearGradient>
+
+    <!-- Atmospheric Lighting -->
+    <radialGradient id="coreAura" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.45" />
+      <stop offset="35%" stop-color="#4f46e5" stop-opacity="0.18" />
+      <stop offset="70%" stop-color="#0ea5e9" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#070a14" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="emeraldAura" cx="78%" cy="28%" r="36%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#070a14" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanAura" cx="22%" cy="72%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#070a14" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Metallic & Neon Gradients -->
+    <linearGradient id="neonPrism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5b4fc" />
+      <stop offset="45%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="neonCyan" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <linearGradient id="glassFacet1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="glassFacet2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Perspective Floor Grid -->
+    <pattern id="subtleGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1" />
+    </pattern>
+
+    <!-- Glow Filters -->
+    <filter id="glowStrong" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#canvasBg)" />
+  <rect width="1200" height="675" fill="url(#subtleGrid)" />
+  <rect width="1200" height="675" fill="url(#coreAura)" />
+  <rect width="1200" height="675" fill="url(#emeraldAura)" />
+  <rect width="1200" height="675" fill="url(#cyanAura)" />
+
+  <!-- Sweeping Diagonal Light Beams -->
+  <g opacity="0.35">
+    <path d="M-100 520 L1300 140" stroke="url(#beamGrad)" stroke-width="1.5" />
+    <path d="M-100 560 L1300 180" stroke="url(#beamGrad)" stroke-width="0.75" opacity="0.6" />
+    <path d="M120 720 L1080 -40" stroke="url(#beamGrad)" stroke-width="1" opacity="0.4" />
+  </g>
+
+  <!-- Isometric / Tilted Orbital Arena Rings -->
+  <g transform="translate(600, 345)">
+    <!-- Outer tilted orbit -->
+    <ellipse cx="0" cy="0" rx="430" ry="135" transform="rotate(-14)" stroke="url(#neonCyan)" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="10 12" />
+    <ellipse cx="0" cy="0" rx="345" ry="105" transform="rotate(-14)" stroke="#6366f1" stroke-opacity="0.32" stroke-width="1.2" />
+    <!-- Counter-tilted orbit -->
+    <ellipse cx="0" cy="0" rx="380" ry="118" transform="rotate(16)" stroke="url(#neonPrism)" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="4 10" />
+    <!-- Inner horizontal halo -->
+    <circle cx="0" cy="-8" r="215" stroke="#818cf8" stroke-opacity="0.14" stroke-width="1" />
+    <circle cx="0" cy="-8" r="168" stroke="#10b981" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="2 8" />
+  </g>
+
+  <!-- Neural Energy Synapses (Connecting Core to 5 Orbiting Nodes) -->
+  <g stroke-width="1.8" opacity="0.65" filter="url(#glowSoft)">
+    <path d="M600 337 Q440 245 270 215" stroke="#38bdf8" stroke-opacity="0.55" />
+    <path d="M600 337 Q410 385 245 455" stroke="#818cf8" stroke-opacity="0.55" />
+    <path d="M600 337 Q760 225 930 195" stroke="#10b981" stroke-opacity="0.55" />
+    <path d="M600 337 Q790 385 955 460" stroke="#c084fc" stroke-opacity="0.55" />
+    <path d="M600 337 L600 112" stroke="#a5b4fc" stroke-opacity="0.5" />
+  </g>
+
+  <!-- Central Crystalline Arena Core -->
+  <g transform="translate(600, 337)">
+    <!-- Outer Hexagonal Shield -->
+    <polygon points="0,-138 120,-69 120,69 0,138 -120,69 -120,-69" fill="#0d1326" fill-opacity="0.75" stroke="url(#neonPrism)" stroke-width="2.5" filter="url(#glowSoft)" />
+
+    <!-- Faceted Geometric Brain / Crystal Structure -->
+    <polygon points="0,-112 96,-56 0,0" fill="url(#glassFacet1)" stroke="#a5b4fc" stroke-opacity="0.4" stroke-width="1" />
+    <polygon points="0,-112 -96,-56 0,0" fill="url(#glassFacet2)" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1" />
+    <polygon points="96,-56 96,56 0,0" fill="url(#glassFacet2)" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
+    <polygon points="-96,-56 -96,56 0,0" fill="url(#glassFacet1)" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1" />
+    <polygon points="96,56 0,112 0,0" fill="url(#glassFacet1)" stroke="#6366f1" stroke-opacity="0.4" stroke-width="1" />
+    <polygon points="-96,56 0,112 0,0" fill="url(#glassFacet2)" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1" />
+
+    <!-- Inner Glowing Core Ring -->
+    <circle cx="0" cy="0" r="56" fill="#090e1c" fill-opacity="0.9" stroke="url(#neonPrism)" stroke-width="2.5" filter="url(#glowSoft)" />
+
+    <!-- Central Neural Spark Emblem -->
+    <path d="M7 -34 L-19 3 H-1 L-7 34 L19 -3 H1 Z" fill="url(#neonPrism)" stroke="#f8fafc" stroke-width="1.5" stroke-linejoin="round" filter="url(#glowStrong)" />
+  </g>
+
+  <!-- 5 Minimal Iconic Floating Nodes (No text, pure visual iconography) -->
+  <!-- Top Node: Reflex Spark -->
+  <g transform="translate(600, 112)" filter="url(#glowSoft)">
+    <circle cx="0" cy="0" r="28" fill="#0f172a" stroke="#a5b4fc" stroke-width="1.8" />
+    <path d="M3 -13 L-9 2 H-1 L-3 13 L9 -2 H1 Z" fill="#a5b4fc" />
+  </g>
+
+  <!-- Top-Left Node: Sequence Grid -->
+  <g transform="translate(270, 215)" filter="url(#glowSoft)">
+    <circle cx="0" cy="0" r="30" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8" />
+    <rect x="-12" y="-12" width="10" height="10" rx="2.5" fill="#38bdf8" />
+    <rect x="2" y="-12" width="10" height="10" rx="2.5" fill="#38bdf8" fill-opacity="0.3" />
+    <rect x="-12" y="2" width="10" height="10" rx="2.5" fill="#38bdf8" fill-opacity="0.3" />
+    <rect x="2" y="2" width="10" height="10" rx="2.5" fill="#38bdf8" />
+  </g>
+
+  <!-- Bottom-Left Node: Precision Reticle -->
+  <g transform="translate(245, 455)" filter="url(#glowSoft)">
+    <circle cx="0" cy="0" r="30" fill="#0f172a" stroke="#818cf8" stroke-width="1.8" />
+    <circle cx="0" cy="0" r="12" stroke="#818cf8" stroke-width="1.8" />
+    <circle cx="0" cy="0" r="4" fill="#f8fafc" />
+    <line x1="-18" y1="0" x2="-8" y2="0" stroke="#818cf8" stroke-width="1.5" />
+    <line x1="8" y1="0" x2="18" y2="0" stroke="#818cf8" stroke-width="1.5" />
+    <line x1="0" y1="-18" x2="0" y2="-8" stroke="#818cf8" stroke-width="1.5" />
+    <line x1="0" y1="8" x2="0" y2="18" stroke="#818cf8" stroke-width="1.5" />
+  </g>
+
+  <!-- Top-Right Node: Neural Wave / Digits Pulse -->
+  <g transform="translate(930, 195)" filter="url(#glowSoft)">
+    <circle cx="0" cy="0" r="30" fill="#0f172a" stroke="#10b981" stroke-width="1.8" />
+    <path d="M-15 2 L-8 2 L-4 -10 L2 11 L7 -4 L11 2 L15 2" stroke="#10b981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Bottom-Right Node: Spatial Diamond Matrix -->
+  <g transform="translate(955, 460)" filter="url(#glowSoft)">
+    <circle cx="0" cy="0" r="30" fill="#0f172a" stroke="#c084fc" stroke-width="1.8" />
+    <polygon points="0,-13 13,0 0,13 -13,0" stroke="#c084fc" stroke-width="1.8" fill="#c084fc" fill-opacity="0.2" />
+    <circle cx="0" cy="0" r="3.5" fill="#f8fafc" />
+  </g>
+
+  <!-- Ambient Floating Particles -->
+  <g fill="#e2e8f0">
+    <circle cx="155" cy="135" r="2" opacity="0.45" />
+    <circle cx="385" cy="95" r="1.5" opacity="0.35" />
+    <circle cx="810" cy="88" r="2" opacity="0.4" />
+    <circle cx="1055" cy="128" r="1.8" opacity="0.5" />
+    <circle cx="1085" cy="340" r="2.2" opacity="0.35" />
+    <circle cx="115" cy="335" r="2" opacity="0.35" />
+    <circle cx="170" cy="575" r="1.6" opacity="0.4" />
+    <circle cx="430" cy="585" r="2" opacity="0.3" />
+    <circle cx="775" cy="590" r="1.8" opacity="0.4" />
+    <circle cx="1040" cy="570" r="2" opacity="0.45" />
+    <circle cx="490" cy="210" r="1.5" fill="#38bdf8" opacity="0.6" />
+    <circle cx="725" cy="455" r="1.8" fill="#10b981" opacity="0.6" />
+  </g>
+</svg>
