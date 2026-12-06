@@ -511,3 +511,64 @@ if (reportForm) {
     }
   });
 }
+
+// --- Signature Intro Curtain + Staggered Hero & Scroll Reveals ---
+(function initIntroAndReveals() {
+  const intro = document.getElementById('intro-overlay');
+  const seenKey = 'ashylabs_intro_seen';
+
+  function revealHero() {
+    document.body.classList.add('hero-ready');
+  }
+
+  if (intro) {
+    const alreadySeen = sessionStorage.getItem(seenKey) === '1';
+    if (alreadySeen) {
+      intro.classList.add('is-hidden');
+      revealHero();
+    } else {
+      sessionStorage.setItem(seenKey, '1');
+      setTimeout(() => {
+        intro.classList.add('is-leaving');
+        revealHero();
+        setTimeout(() => {
+          intro.classList.add('is-hidden');
+        }, 620);
+      }, 950);
+    }
+  } else {
+    revealHero();
+  }
+
+  const revealTargets = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window && revealTargets.length) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    revealTargets.forEach((el) => io.observe(el));
+  } else {
+    revealTargets.forEach((el) => el.classList.add('revealed'));
+  }
+
+  // Subtle magnetic pull on hero primary CTA
+  const heroPrimaryBtn = document.querySelector('.hero-actions .btn-primary');
+  if (heroPrimaryBtn) {
+    heroPrimaryBtn.addEventListener('mousemove', (e) => {
+      const rect = heroPrimaryBtn.getBoundingClientRect();
+      const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.14;
+      const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.18;
+      heroPrimaryBtn.style.transform = `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px)`;
+    });
+    heroPrimaryBtn.addEventListener('mouseleave', () => {
+      heroPrimaryBtn.style.transform = '';
+    });
+  }
+})();
